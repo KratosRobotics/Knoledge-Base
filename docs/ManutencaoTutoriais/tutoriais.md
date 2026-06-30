@@ -14,6 +14,8 @@ Este documento tem como objetivo auxiliar na manutenção dos robôs e trazer o 
 
 # Linha CleanBot (C40 e C30)
 
+## Como calibrar Camera Stereo para Proteção Anti-Queda
+
 ## Como trocar a IPC
 
 ## Como trocar a valvula solenoide e instalar filtro

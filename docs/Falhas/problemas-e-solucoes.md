@@ -223,7 +223,7 @@ Roda motorizada defeituosa.
 
 Substituir roda motorizada defeituosas por nova.
 
-**1. Ao sair do carregador de base, o robô dispara a mensagem "I'm lost" e pede para restaurar localização**
+**2. Ao sair do carregador de base, o robô dispara a mensagem "I'm lost" e pede para restaurar localização**
 
 **Identificação:** 
 
