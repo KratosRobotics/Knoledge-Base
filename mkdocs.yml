@@ -21,7 +21,7 @@ nav:
   - Checklists:
     - PDI: Checklists/pdi.md
     - Instalação: Checklists/instalacao.md
-    - Preventiva: Checklists/preventiva.md
+    - Preventiva: Checklists/preventiva-modelos.md
     - Retorno: Checklists/retorno.md
     - Comercial: Checklists/comercial.md
 
@@ -36,3 +36,4 @@ extra_javascript:
   - https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js
   - js/checkbox.js
   - js/analise-modelo.js
+  - js/preventiva-modelo.js

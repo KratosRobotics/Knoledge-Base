@@ -10,13 +10,11 @@ Este documento tem como objetivo auxiliar na manutenção dos robôs e trazer o 
 
 # Linha DinerBot (T8, T9, T10, T11)
 
-## Como trocar a UI Board
+
 
 # Linha CleanBot (C40 e C30)
 
 ## Como calibrar Camera Stereo para Proteção Anti-Queda
-
-## Como trocar a IPC
 
 ## Como trocar a valvula solenoide e instalar filtro
 
@@ -41,71 +39,68 @@ Este documento tem como objetivo auxiliar na manutenção dos robôs e trazer o 
 
 # Modelo S100
 
-## Como trocar a chassis control board
-
 
 # Geral
 
-## Como duplicar um mapa
+## Backup e Restore de Mapas
 
-### Parte 1 — Baixar o mapa do robô original
+### Backup: Baixar o mapa do robô
 
-1. Dentro da plataforma da Keenon, acesse "Operation and Maintenance Platform" → "Remote Operation and Maintenance" → "Remote Deployment"
+- Dentro da plataforma da Keenon, acesse "Operation and Maintenance Platform" → "Remote Operation and Maintenance" → "Remote Deployment"
 
-2. Clique em "+Create"
+- Clique em "+Create"
 
-3. Selecione o robô que já possui o mapa
+<img src="./mapa-create.png" width="500">
 
-4. Após conectar, acesse Map Management
+- Selecione o robô que possui o mapa que deseja baixar e clique em Remote Mapping
 
-5. Vá em: Settings → Advanced Settings → Download Map
+<img src="./mapa-remote-mapping.png" width="500">
 
-6. Aguarde o download → Será gerado um arquivo .zip com o mapa
+- Após conectar, acesse Map Management
 
-### Parte 2 — Preparar o robô que vai receber o mapa
+- Vá em: Settings → Advanced Settings → Download Map
 
-(Se for o mesmo robô, pode pular essa parte)
+<img src="./mapa-download-map.png" width="500">
 
-7. Vincule o robô à loja (se ainda não estiver)
+- Aguarde o download → Será gerado um arquivo .zip com o mapa
 
-8. No Robot Installation Assistant:
-    - Acesse Settings → Advanced Settings
-    - Clique em Restore to Factory Default
+- Clique em Exit para sair
 
-9. Após reiniciar, siga os passos na tela para realizar o setup inicial
+### Restore: Importar o mapa baixado
 
-10. ⚠️ Importante:
+#### 1. Criar um mapa temporário
 
-    - No app principal: Acesse o menu Super Admin
+- Crie um novo mapa simples no robô (não precisa ser detalhado — ele será sobrescrito)
 
-    - Configure o Data Center = Other Region
+- Finalize o processo clicando em Complete Mapping (verifique na plataforma da Keenon se este novo mapa foi enviado corretamente. Caso não tenha sido, verifique no app principal se o Data Center e o W-Fi estão conectados e tente novamente)
 
-(Dica: reconfigure também os outros parâmetros dentro deste menu)
+#### 2. Sobrescrever o mapa temporário pelo mapa baixado
 
-### Parte 3 — Criar um mapa temporário
+- Dentro da plataforma da Keenon, acesse novamente "Operation and Maintenance Platform" → "Remote Operation and Maintenance" → "Remote Deployment"
 
-11. Crie um novo mapa simples no robô (não precisa ser detalhado — ele será sobrescrito)
+- Clique em "+Create"
 
-12. Finalize o processo clicando em Complete Mapping (verifique na plataforma da Keenon se este novo mapa foi enviado corretamente. Caso não tenha sido, verifique o Data Center e o W-Fi e tente novamente)
+<img src="./mapa-create.png" width="500">
 
-### Parte 4 — Importar o mapa baixado
+- Selecione o robô que vai receber o mapa e clique em Remote Mapping
 
-13. Dentro da plataforma da Keenon, acesse novamente "Operation and Maintenance Platform" → "Remote Operation and Maintenance" → "Remote Deployment"
+<img src="./mapa-remote-mapping.png" width="500">
 
-14. Clique em "+Create"
+- Após conectar, acesse Map Management
 
-15. Selecione o robô que vai receber o mapa
+- Vá em: Settings → Advanced Settings → Import from Local
 
-16. Após conectar, acesse Map Management
+<img src="./mapa-import-from-local.png" width="500">
 
-17. Vá em: Settings → Advanced Settings → Import from Local
+- Selecione o arquivo .zip do mapa baixado → o atual será sobrescrito.
 
-18. Selecione o arquivo .zip baixado anteriormente
+- Clique em Map Upload e aguarde até o mapa ser enviado para nuvem
 
-19. Clique em Map Upload e aguarde
+<img src="./mapa-map-upload.png" width="500">
 
+- Clique em Exit para sair
 
-### Parte 5 — Ajustes finais
+#### 3. Ajustes finais
 
 O mapa será importado com os pontos e restrições, mas **não** inclui:
 
@@ -117,10 +112,9 @@ O mapa será importado com os pontos e restrições, mas **não** inclui:
 
 - Áudio em Português (BR)
 
-Portanto, ajuste de acordo com o que foi configurado no outro robô e não se esqueça de setar também as confugurações do menu Super Admin, se já não foram setadas.
+Portanto, ajuste de acordo com o que foi configurado anteriormente.
 
 ## Rever gravação da movimentação do robô para debug
 
 Operation and maintenance platform -> Device Management -> Playback
 
-## Instalar AnyDesk

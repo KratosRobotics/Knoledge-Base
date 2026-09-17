@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 
-function baixarPDF(tipo) {
+export function baixarPDF(tipo) {
   const { jsPDF } = window.jspdf;
 
   const doc = new jsPDF();
